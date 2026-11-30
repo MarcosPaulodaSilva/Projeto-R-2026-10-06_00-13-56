@@ -1,6 +1,8 @@
 # Projeto R — Vadronia Demo
 
-Repositório oficial do jogo **Projeto R / Vadronia**, em Unity 6000.6.0f1, C# e 2D top-down ortogonal.
+> **O desenvolvimento atual do Projeto R está no [Godot-game](https://github.com/MarcosPaulodaSilva/Godot-game).** Este repositório preserva uma etapa histórica do jogo.
+
+Snapshot de **Projeto R / Vadronia** em Unity 6000.6.0f1, C# e 2D top-down ortogonal.
 
 A raiz deste repositório já é um projeto Unity completo. No Unity Hub, abra a própria raiz clonada.
 
