@@ -1,12 +1,14 @@
 # Projeto R — Vadronia Demo
 
+Para retomar o jogo atual, use [CONTINUE_IN_GODOT.md](CONTINUE_IN_GODOT.md), com os atalhos para estado, arquivos e relatórios.
+
 > **O desenvolvimento atual do Projeto R está no [Godot-game](https://github.com/MarcosPaulodaSilva/Godot-game).** Este repositório preserva uma etapa histórica do jogo.
 
 Snapshot de **Projeto R / Vadronia** em Unity 6000.6.0f1, C# e 2D top-down ortogonal.
 
 A raiz deste repositório já é um projeto Unity completo. No Unity Hub, abra a própria raiz clonada.
 
-## Começar rápido
+## Abrir o snapshot histórico
 
 1. Leia [PROJECT_STATE.md](PROJECT_STATE.md).
 2. Leia [AGENTS.md](AGENTS.md).
@@ -15,7 +17,7 @@ A raiz deste repositório já é um projeto Unity completo. No Unity Hub, abra a
 5. Para testar, siga [docs/PLAYTEST.md](docs/PLAYTEST.md).
 6. Abra `Assets/Scenes/Vadronia.unity` e pressione Play.
 
-Projeto local atual: `C:/Users/Marcos/Downloads/Projeto R/Projeto R VadroniaDemo`.
+Pasta histórica local: `C:/Users/Marcos/Downloads/Projeto R/Projeto R VadroniaDemo`.
 
 ## Estrutura
 
@@ -28,7 +30,7 @@ Tools/             # ferramentas técnicas pequenas
 docs/              # arquitetura, estado histórico, lore e referências
 .github/           # CI e template de PR
 README.md
-PROJECT_STATE.md   # fonte canônica do estado atual
+PROJECT_STATE.md   # estado histórico do snapshot
 AGENTS.md
 ```
 
