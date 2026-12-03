@@ -1,8 +1,6 @@
 # Projeto R — Vadronia Demo
 
-Para retomar o jogo atual, use [CONTINUE_IN_GODOT.md](CONTINUE_IN_GODOT.md), com os atalhos para estado, arquivos e relatórios.
-
-> **O desenvolvimento atual do Projeto R está no [Godot-game](https://github.com/MarcosPaulodaSilva/Godot-game).** Este repositório preserva uma etapa histórica do jogo.
+O Projeto R ativo usa o motor próprio em JavaScript. Use [CONTINUE.md](CONTINUE.md) para chegar ao código e à documentação atuais.
 
 Snapshot de **Projeto R / Vadronia** em Unity 6000.6.0f1, C# e 2D top-down ortogonal.
 
